@@ -1,5 +1,3 @@
 # Final pool of implemented tasks
 
-As of this run there are no implemented tasks: every developer task is missing the
-required `task_config.json` (with non-empty `needed_mcp_servers` and non-empty
-`needed_local_tools` containing `claim_done`), so all tasks are currently "implementing".
+As of this run there are no implemented tasks: every developer task is missing the required task_config.json (with non-empty needed_mcp_servers and non-empty needed_local_tools containing claim_done), so all tasks are currently implementing.
